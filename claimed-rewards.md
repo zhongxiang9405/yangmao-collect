@@ -19,4 +19,5 @@
 | Leonardo AI | 每天 150 Fast Tokens | 2026-12-15 | 有效 |
 | PixAI | 签到 7 天共 108,000 credits | 2026-12-15 | 有效 |
 | WeWeb | 每月 1M AI tokens | 2026-12-15 | 有效 |
+| Mem0 | 每月 10K adds + 1K retrievals | 2026-12-15 | 有效 |
 | Qoder | 14 天 Pro 试用 + 300 Credits | 2026-12-15 | 待客户端激活 |
