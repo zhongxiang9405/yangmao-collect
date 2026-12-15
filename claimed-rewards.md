@@ -20,4 +20,5 @@
 | PixAI | 签到 7 天共 108,000 credits | 2026-12-15 | 有效 |
 | WeWeb | 每月 1M AI tokens | 2026-12-15 | 有效 |
 | Mem0 | 每月 10K adds + 1K retrievals | 2026-12-15 | 有效 |
+| RaoMusic | 每天 2 首免费歌（可商用）+ 每月 50 credits | 2026-12-15 | 有效 |
 | Qoder | 14 天 Pro 试用 + 300 Credits | 2026-12-15 | 待客户端激活 |
