@@ -15,4 +15,6 @@
 | Kling AI | 免费月度 66 credits | 2026-12-15 | 有效 |
 | VisionKut | 每月 2,000 credits，4K 无水印导出 | 2026-12-15 | 有效 |
 | Suno | 每天 50 song credits | 2026-12-15 | 有效 |
+| Dreamina | 每天 225 credits | 2026-12-15 | 有效 |
+| Leonardo AI | 每天 150 Fast Tokens | 2026-12-15 | 有效 |
 | Qoder | 14 天 Pro 试用 + 300 Credits | 2026-12-15 | 待客户端激活 |
