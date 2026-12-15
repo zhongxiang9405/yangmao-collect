@@ -6,3 +6,4 @@
 |---|---|---|---|
 | Magic Hour | 欢迎 350 + 每日 100 credits | 2026-12-15 | 有效 |
 | Perch AI | Starter 每月 20,000 PT（约 $20） | 2026-12-15 | 有效 |
+| TestSprite | Free 每月 150 credits | 2026-12-15 | 有效 |
