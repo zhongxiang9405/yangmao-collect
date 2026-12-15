@@ -8,4 +8,7 @@
 | Perch AI | Starter 每月 20,000 PT（约 $20） | 2026-12-15 | 有效 |
 | TestSprite | Free 每月 150 credits | 2026-12-15 | 有效 |
 | Paperguide | 每月 1,500 AI 积分 | 2026-12-15 | 有效 |
+| Free.ai | 每天 30,000 tokens + API 每月 1,000 次请求 | 2026-12-15 | 有效 |
+| 1min.AI | 注册赠 250,000 + 每天访问 15,000 credits | 2026-12-15 | 有效 |
+| Mudbase Studio | 每月最高 500 credits（100/活跃日） | 2026-12-15 | 有效 |
 | Qoder | 14 天 Pro 试用 + 300 Credits | 2026-12-15 | 待客户端激活 |
