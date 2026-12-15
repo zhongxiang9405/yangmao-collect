@@ -12,4 +12,6 @@
 | 1min.AI | 注册赠 250,000 + 每天访问 15,000 credits | 2026-12-15 | 有效 |
 | Mudbase Studio | 每月最高 500 credits（100/活跃日） | 2026-12-15 | 有效 |
 | NoScribe | 每月 300 credits（约 5 小时转录） | 2026-12-15 | 有效 |
+| Kling AI | 免费月度 66 credits | 2026-12-15 | 有效 |
+| VisionKut | 每月 2,000 credits，4K 无水印导出 | 2026-12-15 | 有效 |
 | Qoder | 14 天 Pro 试用 + 300 Credits | 2026-12-15 | 待客户端激活 |
