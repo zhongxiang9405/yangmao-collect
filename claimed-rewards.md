@@ -10,13 +10,13 @@
 | 2 | Perch AI | Starter 每月 20,000 PT（约 $20），已到账 | https://chat.perchai.app/ |
 | 3 | TestSprite | Free 每月 150 credits，已到账 | https://www.testsprite.com/dashboard-v3/o/zhongxiang9405s-workspace-17dfb1f6/get-started |
 | 4 | Paperguide | 每月 1,500 AI 积分，已到账 | https://paperguide.ai/zh/ |
-| 5 | Free.ai | 每天 30,000 tokens 已到账 | https://free.ai/account/ |
+| 5 | Free.ai | 每天 30,000 tokens 已到账（2026-12-20 站点全天不可达，当日刷新未核实） | https://free.ai/account/ |
 | 6 | 1min.AI | 注册赠 250,000 + 每天访问 15,000 credits（余额 181,000） | https://app.1min.ai |
 | 7 | Mudbase Studio | 每个活跃日 +100 credits，每月最高 500（签到受阻·降级观察：强制手机号验证） | https://studio.mudbase.dev |
 | 8 | NoScribe | 每月 300 credits 已到账，1 credit = 1 分钟转录，约 5 小时 | https://noscribe.ai/app/account |
 | 9 | Kling AI | 免费月度 66 credits 已到账，有效期至 2027-01-15 | https://kling.ai/app/account |
 | 10 | VisionKut | 每月 2,000 credits 已到账，每月首次使用补回 2,000 | https://app.visionkut.com/credits |
-| 11 | Suno | 每天 50 song credits，免费模型可用（2026-12-18 页面剩余 200，与 50/天口径不一致，以实测为准） | https://suno.com |
+| 11 | Suno | 每天 50 song credits，免费模型可用（2026-12-20 21:00 settings 页确认剩余 200，与 50/天口径不一致，以实测为准） | https://suno.com |
 | 12 | Dreamina | 每天登录访问 225 credits，已到账 | https://dreamina.capcut.com |
 | 13 | Leonardo AI | 每天 150 Fast Tokens 已到账，每 24 小时重置不累积 | https://app.leonardo.ai |
 | 14 | PixAI | 连签 Day5 25,000 已到账（余额 123,000，5/7；Day6 为下一项） | https://pixai.art |
