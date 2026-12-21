@@ -8,7 +8,7 @@
 
 待验证的项目只记在内部，不写入公开 README，避免推荐没测过的东西。
 
-最后更新：2026-12-18
+最后更新：2026-12-21
 
 ---
 
@@ -31,7 +31,7 @@
 - 说明：轻量定时任务管理面板，类似青龙，Docker 部署，自托管免费。
 - 能领什么：本身是定时任务管理工具，用来定时跑签到、领券等脚本，间接领各平台的签到奖励。
 - 怎么领：用 Docker 在自己的服务器或电脑上部署，按 README 说明配置定时任务和脚本。
-- 验证：2026-12-11 打开 README 并实际打开演示站核对通过，演示站可访问、显示 v4.0.7。Star 720，Fork 85，最近更新 2026-12-10，最新稳定版 v4.0.7。无绑卡、手机号或付费要求。
+- 验证：2026-12-11 打开 README 并实际打开演示站核对通过，演示站可访问。Star 733，Fork 86，最近更新 2026-12-17，最新稳定版 v4.0.10（2026-12-19 复查上游 README 与提交记录确认）。无绑卡、手机号或付费要求。
 - 注意：不要在演示站填真实 Cookie 或密码，敏感信息只填自己的面板。
 
 ### 3. DailyCheckIn（多平台每日签到）
@@ -101,24 +101,18 @@
 - 说明：Trae 每日自动签到与积分监控工具，纯 Python 标准库零依赖，支持青龙面板、GitHub Actions 和本地定时任务；多账号签到、Token 自动续期、签到后用 entitlement 接口回读真实积分余额，并可推送到企业微信 / PushPlus / Telegram。当前版本 v1.2.4。
 - 能领什么：Trae 每日签到积分（用于 Trae AI 编程额度），具体数额与积分包到期以账号回读为准，README 未承诺固定数额。
 - 怎么领：自备青龙面板或 Fork 后用 GitHub Actions。用 trae_get_token.py 从 Trae 客户端提取 refreshToken，或用 trae_sms_login.py 走官网网页 OAuth 登录换 Token，填入 TRAE_ACCOUNTS 等环境变量 / Secrets；Actions 版需先添加 TRAE_CACHE_KEY（随机长字符串，用于加密轮换后的 Token 缓存），并自行取消 daily.yml 里 schedule 的注释开启定时（示例为北京时间 00:23）。
-- 验证：2026-12-16 打开 README、仓库文件列表与 .github/workflows/daily.yml 核对通过（Secrets 存放令牌、缓存加密、工作流保活结构完整），并实际打开官网 https://www.trae.ai 确认加载正常。Star 91，Fork 77，最近更新 2026-12-15，open issue 0，仍在维护。官方版永久免费，无绑卡、付费要求。
+- 验证：2026-12-16 打开 README、仓库文件列表与 .github/workflows/daily.yml 核对通过（Secrets 存放令牌、缓存加密、工作流保活结构完整），并实际打开官网 https://www.trae.ai 确认加载正常。Star 94，Fork 82，最近更新 2026-12-19（新增纯 Python 初始化/定时入口），open issue 0，仍在维护（2026-12-21 复查）。官方版永久免费，无绑卡、付费要求。
 - 注意：refreshToken 与设备密钥等于登录凭证，只放自己仓库的 Secrets 或自己的面板，不要发给别人；网页登录时的验证码 / 滑块在 Trae 官网页面由本人完成；自动化签到可能随 Trae 规则变化失效或触发风控，使用前请自己确认；任何收费的“内部版 / 代部署”都是假的，作者已明确警告。
 
 ### 10. awesome-free-ai-coding（免费 AI 编程与 LLM API 清单，2026-12-16 新增验证通过）
 
 - GitHub：https://github.com/mvalentsev/awesome-free-ai-coding
 - 网站：https://mvalentsev.github.io/awesome-free-ai-coding/
-- 说明：免费 LLM API 与 AI 编程 Agent 的清单站，收录 128 个仍有效的免费优惠（其中 123 个无需银行卡）、145 个免费模型；每周两次用 live probe 对照厂商 API 或定价页核查每行，失效的移入 Archive 并保留原因，每行都有 verified 日期与证据链接。
+- 说明：免费 LLM API 与 AI 编程 Agent 的清单站，收录 128 个仍有效的免费优惠（网站标题口径，其中多数无需银行卡）；每周两次用 live probe 对照厂商 API 或定价页核查每行，失效的移入 Archive 并保留原因，每行都有 verified 日期与证据链接。
 - 能领什么：各家编程 Agent 免费档、LLM API 免费额度、无卡试用与免费模型，具体限额以清单每行引用的厂商原话为准。
 - 怎么领：打开网站按 Agents / APIs / Trials 分类找需要的，点每行的 verified 链接看证据与限额，再去厂商官网按其免费档说明注册领取；清单本身无需注册、无需绑卡。
-- 验证：2026-12-16 打开 README 的 “How this list stays fresh” 方法说明（probe 门控、3 次失败或 60 天未通过即归档、变更留 history）并实际打开网站核对通过，网站显示 128 个 verified free tiers、各行 verified 日期为 2026-12-14 / 15 等近期日期。Star 343，Fork 44，最近更新与推送 2026-12-15，open issue 2，仍在高频维护。
+- 验证：2026-12-16 打开 README 的 “How this list stays fresh” 方法说明（probe 门控、3 次失败或 60 天未通过即归档、变更留 history）并实际打开网站核对通过，网站显示 128 个 verified free tiers、各行 verified 日期为 2026-12-17 / 18 等近期日期（2026-12-21 复查网站与仓库，推送 2026-12-20）。Star 348，Fork 48，open issue 2，仍在高频维护。
 - 注意：清单里有 5 个需绑卡的项目已标 💳，跳过不要绑卡；标 👁 的表示你发送的内容可能被用于训练模型，勿传敏感代码；聚合网关类经第三方路由，使用前请自己评估；每家注册前仍以其官网最新规则为准，遇到要银行卡或手机号就停。
-
----
-
-## 待验证
-
-暂无公开收录的待验证项目。待验证的候选只记在内部，验证通过后才会移到上面的已验证列表。
 
 ### 11. workbuddy-auto-signin（WorkBuddy / Qoder 自动签到脚本，2026-12-18 新增验证通过）
 
@@ -127,7 +121,7 @@
 - 说明：两个自包含的 Python 脚本（MIT 开源、零第三方依赖），只读自己机器上的登录态：signin.py 每天自动领取 WorkBuddy 签到积分并处理成长中心奖励（旅行礼物、任务、盲盒、连登兑换、断登补签，支持多账号轮转）；qoder_signin.py 为符合资格的 Qoder 账号自动领取每日 100 通用 Credits。Windows / macOS 可用系统定时静默运行。
 - 能领什么：WorkBuddy 每日签到积分与成长中心奖励；Qoder 每日 100 Credits（领取后 30 天有效，每天北京时间 10:00 刷新、无补领）。Qoder 免费体验版自 2026-11-19 起已停止发放，只有试用期、个人付费订阅或 Qoder CN 有效会员卡账号能领。
 - 怎么领：在自己电脑先登录 WorkBuddy / Qoder 桌面端，clone 仓库后按官网安装指南运行安装脚本（Windows 任务计划程序 / macOS launchd），或手动运行 python signin.py auto / python qoder_signin.py auto。
-- 验证：2026-12-18 打开 README、仓库文件列表并实际打开项目官网核对通过（官网显示 v1.8.9、安装与命令说明完整、Qoder 资格规则与官方活动一致）。Star 3193，Fork 272，最近更新 2026-12-14，仍在维护。脚本免费开源，无绑卡、付费要求；Qoder 每日 100 的资格限制是平台活动规则，不是脚本收费。
+- 验证：2026-12-18 打开 README、仓库文件列表并实际打开项目官网核对通过（官网显示 v1.8.9、安装与命令说明完整、Qoder 资格规则与官方活动一致）。Star 3257，Fork 276，最近更新 2026-12-19，仍在维护（2026-12-21 复查官网 v1.8.9 与仓库）。脚本免费开源，无绑卡、付费要求；Qoder 每日 100 的资格限制是平台活动规则，不是脚本收费。
 - 注意：签到接口逆向自桌面端，客户端更新可能导致失效，失效时更新脚本；多账号绑定会在本机 accounts/ 保存登录凭据副本，不要提交到 git、不要同步到网盘或分享；README 赞助商区的第三方 API 中转推广链接与脚本本身无关，不要轻信；脚本为非官方项目，使用风险自负。
 
 ### 12. Daily-Auto（GitHub Actions 多平台自动签到，2026-12-18 新增验证通过）
@@ -149,3 +143,49 @@
 - 怎么领：自备青龙面板，按 README 的 ql repo 命令拉取脚本，在青龙环境变量里填入各平台自己的 token 与推送 key，设置一个聚合定时任务。
 - 验证：2026-12-18 打开 README 并核对仓库文件列表（workbuddy_checkin.py、trae_checkin.py、minimax_checkin.py、checkin_all.py、epic_free_game.py、xb.py 等齐全，环境变量说明完整）通过。Star 166，Fork 13，最近更新 2026-10-27，仍在维护。无绑卡、付费要求；Server酱每天 5 条免费推送额度。
 - 注意：各平台 token 只填自己的面板，不要发给别人；仓库里的股票行情、交易提醒等脚本与薅羊毛无关，不需要不要启用；README 的 Server酱链接带推广参数，与脚本本身无关；脚本自动化可能随平台规则变化失效，使用前请自己确认。
+
+### 14. Qoder Daily（Qoder 中国版 / 国际版每日奖励领取，2026-12-19 新增验证通过）
+
+- GitHub：https://github.com/L0NE-6/Qoder-Daily
+- 网站：Qoder 官网 https://qoder.com
+- 说明：Qoder 中国版 / 国际版每日奖励领取工具，支持青龙面板、GitHub Actions 与本地运行；双地区设备身份隔离、Token 轮换恢复、多账号与多渠道推送。成功判据严格：活动实际下发并完成 claim 后才按成功报告，缺设备身份、窗口未开或没有活动行时保留中性状态，不虚报已签。
+- 能领什么：Qoder 当前下发的每日 Credits 活动（中国版与国际版分别领取），并处理可发现的 Pro 升级活动；具体数额与资格以 Qoder 活动下发为准。Qoder 免费体验版自 2026-11-19 起已停止发放每日 100，只有试用期、付费订阅或有效会员卡账号能领（与已收录 workbuddy-auto-signin 条目口径一致）。
+- 怎么领：自备青龙面板或 Fork 后用 GitHub Actions。按 README 用设备授权登录取得中国版 `QODER_TOKENS` / 国际版 `QODER_GLOBAL_TOKENS` 与对应地区设备身份，填入自己的环境变量 / Secrets，设置定时任务（默认北京时间 10:00-11:00 内开窗补拉）。
+- 验证：2026-12-19 打开 README（v1.0.25，2026-12-18）并核对 .github/workflows（daily.yml、account2.yml、tests.yml 齐全）与提交记录（2026-12-18）通过，并实际打开 Qoder 官网确认加载正常。Star 41，Fork 36，仍在维护（2026-12-21 复查仓库未归档、Qoder 官网 FAQ 仍称新用户免费试用两周专业版）。官方版永久免费，无绑卡、付费要求；Qoder 每日 Credits 的资格限制是平台活动规则，不是脚本收费。
+- 注意：Token 与设备身份等于登录凭证，只放自己仓库的 Secrets 或自己的面板，不要发给别人；同一设备身份下每日只允许一个账号领取，其余账号会按 blocked 报告；自动化领取可能随 Qoder 规则变化失效或触发风控，使用前请自己确认；任何收费的“内部版 / 代部署”都是假的，作者已明确警告。
+
+### 15. nodeloc-auto-signin（NodeLoc 论坛每日签到，2026-12-21 新增验证通过）
+
+- GitHub：https://github.com/king108star/nodeloc-auto-signin
+- 网站：NodeLoc 论坛 https://www.nodeloc.com
+- 说明：NodeLoc 论坛每日自动签到脚本（MIT 开源），直接调用站点前端使用的 JSON 接口，不启动浏览器；支持多账号、重复执行幂等、签到后复核状态，可选 Telegram 通知，带 GitHub Actions 每日定时（北京时间 08:05），也支持青龙面板与 Windows 计划任务。
+- 能领什么：NodeLoc 每日签到能量（论坛积分），数额以站点签到规则为准。
+- 怎么领：登录 NodeLoc 后按 README 从浏览器请求头复制自己的 Cookie，本地放 cookie.txt 或环境变量 NL_COOKIE；用 GitHub Actions 时把 Cookie 存入自己仓库的 Secret NL_COOKIE 后启用工作流。
+- 验证：2026-12-21 打开 README 核对通过（配置优先级、退出码、Actions/青龙/Windows 三种定时方式写清），并实际打开 NodeLoc 官网确认站点正常运行。Star 227，Fork 11，最近推送 2026-11-25，未归档。无绑卡、手机号或付费要求。
+- 注意：Cookie 等于登录凭证，只放自己的机器或自己仓库的 Secret，不要提交、截图或发到公开群组；接口来自站点前端而非官方文档 API，站点更新后可能失效；仅用于自己的账号、保持低频并遵守站点规则。
+
+### 16. QinglongScripts（青龙面板多服务签到脚本集合，2026-12-21 新增验证通过）
+
+- GitHub：https://github.com/Zoeicx/QinglongScripts
+- 网站：无独立官网，项目页即官网；各脚本 API 文档见仓库 api/ 目录
+- 说明：青龙面板自动任务订阅仓库（MIT 开源），每个脚本有单独说明、统一环境变量清单（env.json）与 API 文档，提交记录含回归测试。签到类脚本包括 Bilibili 每日任务、GLaDOS / Railgun 签到、NodeSeek 签到、森空岛签到、百度贴吧签到、机场签到、LinuxSB 签到，另有 Epic 每周免费游戏推送、HelloGithub 月刊等提醒类脚本。
+- 能领什么：各平台自身的签到奖励（如 B 站经验/硬币、GLaDOS 签到流量天数、NodeSeek 与森空岛签到奖励、贴吧经验），数额以各平台为准。
+- 怎么领：自备青龙面板，按 README 添加订阅后只启用需要的脚本，在环境变量里填各平台自己的 Cookie 等配置（详见 env.json 与各脚本说明）。
+- 验证：2026-12-21 打开 README、脚本列表与 env.json 核对通过（订阅方式、脚本功能表、环境变量说明齐全）。Star 80，Fork 14，最近推送 2026-11-29，未归档。无绑卡、付费要求。
+- 注意：各平台 Cookie/Token 只填自己的面板，不要发给别人；仓库含 Bitwarden 密码库同步（Sync_Password.py）、SSL 证书检查等与薅羊毛无关且涉及敏感数据的脚本，不需要不要启用；订阅时用白名单只拉需要的脚本；部分脚本在 Cookie 失效时会用邮箱验证码或账号密码保底登录，只填自己的账号；脚本自动化可能随平台规则变化失效，使用前请自己确认。
+
+### 17. skyland-auto-sign（森空岛明日方舟/终末地每日签到，2026-12-21 新增验证通过）
+
+- GitHub：https://github.com/YueHen14/skyland-auto-sign
+- 网站：森空岛官网 https://www.skland.com/
+- 说明：明日方舟与明日方舟：终末地的森空岛每日自动签到脚本（MIT 开源），支持本地 / MAA、GitHub Actions、Docker / 家用 NAS 与华为云函数四种运行方式；多账号 Token 解析去重、凭据在日志与推送中自动脱敏，仓库附带离线单元测试。
+- 能领什么：森空岛每日签到福利（明日方舟/终末地签到奖励），具体以森空岛签到页为准。
+- 怎么领：推荐 GitHub Actions 方式：Fork 后在自己仓库的 Actions Secrets 里填鹰角通行证 Token（登录森空岛官网后按 README 从账号信息接口取得），启用定时工作流；也可本地用 Python 源码运行。
+- 验证：2026-12-21 打开 README 核对通过（四种部署方式、环境变量与安全特性写清，含重复签到 403 已签到兼容修复），并实际打开森空岛官网确认可访问（页面含「签到福利」入口）。Star 68，Fork 80，最近推送 2026-12-10，未归档，open issue 0。无绑卡、付费要求。
+- 注意：Token 等于登录凭证，只放自己仓库的 Secrets 或自己的环境，不要发给别人；优先用源码或 GitHub Actions 运行，仓库预构建 ZIP 的直链指向另一仓库，下载预构建包前请核对仓库提供的 SHA256 或自行构建；华为云函数方式需要自己的华为云账号并完成其账号验证，不想注册云账号就用 Actions 方式；自动化签到可能随森空岛规则变化失效，使用前请自己确认。
+
+---
+
+## 待验证
+
+暂无公开收录的待验证项目。待验证的候选只记在内部，验证通过后才会移到上面的已验证列表。
