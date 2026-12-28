@@ -2,7 +2,7 @@
 
 详细记录（使用方法、有效期、限制）在个人云盘维护，此处只留简要清单。只记真正验证到账的项目。
 
-更新：2026-12-24（68 项有效 + Qoder 待激活）
+更新：2026-12-28（72 项有效 + Qoder 待激活）
 
 | # | 名称 | 奖励 | 使用入口 |
 |---|---|---|---|
@@ -11,7 +11,7 @@
 | 3 | TestSprite | Free 每月 150 credits，已到账 | https://www.testsprite.com/dashboard-v3/o/zhongxiang9405s-workspace-17dfb1f6/get-started |
 | 4 | Paperguide | 每月 1,500 AI 积分，已到账 | https://paperguide.ai/zh/ |
 | 5 | Free.ai | 每天 30,000 tokens 已到账（2026-12-21 站点恢复、当日已刷新；API key 已导出） | https://free.ai/account/ |
-| 6 | 1min.AI | 注册赠 250,000 + 每天访问 15,000 credits（余额 241,000） | https://app.1min.ai |
+| 6 | 1min.AI | 注册赠 250,000 + 每天访问 15,000 credits（余额 301,000） | https://app.1min.ai |
 | 7 | Mudbase Studio | 每个活跃日 +100 credits，每月最高 500（签到受阻·降级观察：强制手机号验证） | https://studio.mudbase.dev |
 | 8 | NoScribe | 每月 300 credits 已到账，1 credit = 1 分钟转录，约 5 小时 | https://noscribe.ai/app/account |
 | 9 | Kling AI | 免费月度 66 credits 已到账，有效期至 2027-01-15 | https://kling.ai/app/account |
@@ -19,7 +19,7 @@
 | 11 | Suno | 每天 50 song credits，免费模型可用（2026-12-20 21:00 settings 页确认剩余 200，与 50/天口径不一致，以实测为准） | https://suno.com |
 | 12 | Dreamina | 每天登录访问 225 credits，已到账 | https://dreamina.capcut.com |
 | 13 | Leonardo AI | 每天 150 Fast Tokens 已到账，每 24 小时重置不累积 | https://app.leonardo.ai |
-| 14 | PixAI | 7 天连签完成、新一轮每日 10,000 已到账（余额 198,000） | https://pixai.art |
+| 14 | PixAI | 7 天连签完成、新一轮每日 10,000 已到账（余额 238,000） | https://pixai.art |
 | 15 | WeWeb | 每月 1M AI tokens 已到账，2027-01-15 刷新 | https://dashboard.weweb.io |
 | 16 | Mem0 | 每月 50,000 adds + 10,000 retrievals（BYOK 已连接 OpenRouter 免费模型，2026-12-20 实测） | https://app.mem0.ai |
 | 17 | RaoMusic | 每天 2 首免费歌 + 每月 50 credits 已到账 | https://raomusic.com/create |
@@ -50,7 +50,7 @@
 | 42 | Daytona | $100 免费额度（2027-12-16 到期） | https://app.daytona.io/dashboard |
 | 43 | Speechmatics | 100 credits（约 417 小时 Melia 1 预录转录） | https://portal.speechmatics.com/dashboard |
 | 44 | Context.dev | Free 每月 1,000 credits 已到账（1,000/1,000） | https://context.dev/dashboard |
-| 45 | Civitai | 新账号 100 Blue Buzz + 每日 Claim 25（Buzz 275） | https://civitai.com |
+| 45 | Civitai | 新账号 100 Blue Buzz + 每日 Claim 25（Buzz 375） | https://civitai.com |
 | 46 | APOB AI | Nano 免费档每天 80 credits（已补满 80/80） | https://app.apob.ai/workstation |
 | 47 | Better Analyst | 30 welcome credits（至 2027-01-15）+ 每日 6 credits（总余 36） | https://app.betteranalyst.com/dashboard |
 | 48 | OpenRouter | 25+ 个 :free 模型免费调用（20/分钟、50/天） | https://openrouter.ai |
@@ -70,8 +70,12 @@
 | 62 | Podflare | Free 沙箱 5 compute hours/月、10 并发、2 vCPU/2GB/1GB（$200 为 Scale 月费，承诺额度未核实） | https://podflare.ai/dashboard |
 | 63 | Impulse AI | Free 每月 100 次 API 调用 + 每周 1 次 build（构建/测试预测免费） | https://app.impulselabs.ai/ |
 | 64 | Nanonets | Free 一次性 50 credits（折算约 $50，Lifetime 终身额度） | https://app.trailhq.com/ |
-| 65 | Inferaft | DeepSeek V4.1 Flash 每天 5,000,000 tokens API（免费至 2027-03-30） | https://inferaft.com/dashboard |
+| 65 | Inferaft | DeepSeek V4.1 Flash 每天 10,000,000 tokens API（10M/天促销限额至 2027-01-08 UTC） | https://inferaft.com/dashboard |
 | 66 | AssemblyAI | $50 credits（转写/TTS/LLM Gateway，未显示到期日） | https://www.assemblyai.com/dashboard/home |
 | 67 | SoMark | 文档解析 500 页/天、2,000 页/月 | https://somark.ai/Studio/dashboard |
 | 68 | Requesty | 免费模型 200 请求/天 + 20/分钟（Gemma 4 / Nemotron，每日重置） | https://app.requesty.ai/model-library |
-| 69 | Qoder（待激活） | 14 天 Pro 试用 + 300 Credits，结束自动降级免费版无费用 | https://qoder.com |
+| 69 | Voyage AI | 17 个模型首批免费 tokens（多数 200M、finance-2/law-2 为 50M），无到期日，3 RPM/10K TPM | https://dashboard.voyageai.com/ |
+| 70 | Google Flow | 非订阅每天 50 credits 不结转（Veo 3.1-Lite 约 5 条/天） | https://flow.google.com/ |
+| 71 | Sybil | 107 个开放模型聊天+API 预览期免费（无卡无手机号，免费至 2027-01-02 01:00 北京时间，之后无免费档） | https://sybil.com/chat |
+| 72 | CLoD | 每日免费文本 50 请求/200K tokens + 5 图/天 + 3 视频/天（每日重置） | https://app.clod.io/user |
+| 73 | Qoder（待激活） | 14 天 Pro 试用 + 300 Credits，结束自动降级免费版无费用 | https://qoder.com |
