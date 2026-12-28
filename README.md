@@ -8,7 +8,7 @@
 
 待验证的项目只记在内部，不写入公开 README，避免推荐没测过的东西。
 
-最后更新：2026-12-21
+最后更新：2026-12-28
 
 ---
 
@@ -31,7 +31,7 @@
 - 说明：轻量定时任务管理面板，类似青龙，Docker 部署，自托管免费。
 - 能领什么：本身是定时任务管理工具，用来定时跑签到、领券等脚本，间接领各平台的签到奖励。
 - 怎么领：用 Docker 在自己的服务器或电脑上部署，按 README 说明配置定时任务和脚本。
-- 验证：2026-12-11 打开 README 并实际打开演示站核对通过，演示站可访问。Star 733，Fork 86，最近更新 2026-12-17，最新稳定版 v4.0.10（2026-12-19 复查上游 README 与提交记录确认）。无绑卡、手机号或付费要求。
+- 验证：2026-12-11 打开 README 并实际打开演示站核对通过，演示站可访问。Star 733，Fork 86，最近更新 2026-12-17，最新稳定版 v4.1.0（2026-12-25 实际打开演示站确认显示 v4.1.0）。无绑卡、手机号或付费要求。
 - 注意：不要在演示站填真实 Cookie 或密码，敏感信息只填自己的面板。
 
 ### 3. DailyCheckIn（多平台每日签到）
@@ -183,6 +183,86 @@
 - 怎么领：推荐 GitHub Actions 方式：Fork 后在自己仓库的 Actions Secrets 里填鹰角通行证 Token（登录森空岛官网后按 README 从账号信息接口取得），启用定时工作流；也可本地用 Python 源码运行。
 - 验证：2026-12-21 打开 README 核对通过（四种部署方式、环境变量与安全特性写清，含重复签到 403 已签到兼容修复），并实际打开森空岛官网确认可访问（页面含「签到福利」入口）。Star 68，Fork 80，最近推送 2026-12-10，未归档，open issue 0。无绑卡、付费要求。
 - 注意：Token 等于登录凭证，只放自己仓库的 Secrets 或自己的环境，不要发给别人；优先用源码或 GitHub Actions 运行，仓库预构建 ZIP 的直链指向另一仓库，下载预构建包前请核对仓库提供的 SHA256 或自行构建；华为云函数方式需要自己的华为云账号并完成其账号验证，不想注册云账号就用 Actions 方式；自动化签到可能随森空岛规则变化失效，使用前请自己确认。
+
+### 18. stack-on-a-budget（开发者免费套餐清单，逐项标注是否需绑卡，2026-12-22 新增验证通过）
+
+- GitHub：https://github.com/255kb/stack-on-a-budget
+- 网站：无独立官网，项目页即官网；分类页在仓库 pages/ 目录
+- 说明：面向预算有限开发者的免费套餐服务清单，按应用托管、数据库、监控、API 管理等分类整理；每项写清免费额度、优缺点、限制，并明确标注是否需要信用卡（Credit card required: Yes/No），方便先筛掉要绑卡的。
+- 能领什么：各家云托管、数据库、监控、邮件、API 等服务的免费套餐额度，具体以每项引用的官网定价页为准。
+- 怎么领：打开 README 按分类进入 pages/ 分类页，优先挑标注 Credit card required: No 的服务，点其定价页链接去官网按免费套餐说明注册使用；清单本身无需注册、无需绑卡。
+- 验证：2026-12-22 打开 README 并核对 pages/app-hosting.md 分类页通过（Alwaysdata、AWS EC2、Azure、blitz.cloud 等每项含免费额度、限制与是否需绑卡标注），并实际打开 README 顶部赞助商 Mockoon 官网 https://mockoon.com 确认加载正常。Star 12505，最近提交 2026-12-21（合并更新 Taskade 免费套餐的 PR），未归档，仍在维护。
+- 注意：清单由 Mockoon 赞助，顶部有其推广链接，与清单内容无关、不要轻信推广；标注需绑卡的项目（如 AWS EC2、Azure App Service）跳过不要绑卡；免费额度以各服务官网最新说明为准，注册前仍以官网为准，遇到要银行卡或手机号就停。
+
+### 19. epic-free-games-claim（浏览器扩展自动领 Epic/Steam/GOG 免费游戏，2026-12-23 新增验证通过）
+
+- GitHub：https://github.com/spin311/epic-free-games-claim
+- 网站：Chrome 应用商店 https://chromewebstore.google.com/detail/free-game-claimer-for-ste/mndghaafpgiinfecbbbcppppiblmjepk ；Firefox Add-ons 见仓库 README
+- 说明：开源浏览器扩展（Free Game Claimer），在你已登录的浏览器里定时检查 Epic Games Store、Steam、GOG、IndieGala 并自动领取免费游戏；不需要服务器，不接触你的密码，设置与已领记录只存在本机浏览器，无统计追踪。
+- 能领什么：Epic 每周免费游戏（领了永久入库）、Steam 免费保留游戏、GOG 赠送游戏、IndieGala 免费游戏；Prime Gaming 需已有 Amazon Prime 会员，没有会员就不要开启该商店。
+- 怎么领：从 Chrome 应用商店或 Firefox Add-ons 安装扩展，在同一浏览器登录要用的商店账号，打开扩展选商店与检查频率即可；也可开「只列出不领取」模式自己手动领。浏览器关着时不会领取，电脑关机期间错过的需自己补领。
+- 验证：2026-12-23 打开 README 核对通过（权限表、隐私说明、各商店领取方式写清），并实际打开 Chrome 应用商店页面确认：100K 用户、版本 4.3.3、2026-12-18 更新、开发者 spin311、隐私披露不收集数据。Star 2353，最近提交 2026-12-22，未归档，仍在维护。Epic 免费游戏页本次抓取被策略拦截，未直接打开，以商店页与 README 核对为准。
+- 注意：扩展靠你浏览器里的登录状态领取，不要把账号密码填给任何第三方页面；Prime Gaming 是付费会员权益，没有 Prime 不要为它开通付费；自动化领取可能随商店页面改版暂时失效（仓库 issue 里有 GOG 改版等报告），重要游戏建议自己确认已入库；只从官方商店安装，不要下载不明来源的扩展包。
+
+### 20. checkbox（签到盒，青龙多站签到脚本合集，2026-12-24 新增验证通过）
+
+- GitHub：https://github.com/Wenmoux/checkbox
+- 网站：无官方站，项目页即官网
+- 说明：常用网站/App 每日签到脚本合集（青龙面板/本地/云函数），仓库内 98 个脚本，覆盖刺猬猫、AcFun、晋江、起点、NGA、猫耳FM、网易蜗牛读书、多看阅读、阿里云盘、夸克网盘、麦当劳等。
+- 能领什么：各站每日签到积分/书豆/月石/免费时长/云盘空间等，按所启用的脚本而定。
+- 怎么领：青龙订阅 `ql repo https://github.com/Wenmoux/checkbox.git "checkbox|install" "old" "modules|scripts|config|Template|sendmsg" "master"`，运行安装任务后在 `/ql/data/config/config.yml` 填 cookie，并只在 `cbList` 里列出自己要跑的任务名（& 分隔）；本地运行为 `npm install` 后 `node checkbox.js 脚本名`。默认只跑 cbList 列出的脚本，不会全部启用。
+- 验证：2026-12-24 深验通过。仓库未归档，Star 2569、Fork 541，最近代码提交 2026-11-08（合并 PR 修复签到）；逐项清点 98 个脚本与敏感脚本，确认白名单机制（cbList 显式列名才运行）、凭据只存用户自己青龙 config.yml、无代跑，统计 README 邀请链接占比约两成，核查无绑卡/付费/可疑下载要求。
+- 注意：① 各脚本无实测日期标注，部分已失效（见仓库 issue），逐个启用、逐个看日志，别一次全开。② 不要启用或慎用：hbooker 的 buy_list 必须留空（否则自动花代币买章节）；sector0x 首次先设 dry_run: true（模板默认真实领取/创建外派）；hykb_exchange_goods 会兑换商品；4399_yx/4399_zhb 需付费第三方打码；xjvideo、pfjsq 等与签到无关的脚本默认不启用。③ sxmd、acfun、lenovo、everphoto、linovel、gobing、linkai、xiaobai、aifengyue 需填明文账号密码，优先选 cookie/token 脚本；aliyun、quark、mcdonald、sector0x 的 token 只存自己面板。④ 不要用 ycurl 远程配置文件托管凭据；不用推送就不要填 Push 段（Telegram 推送默认经第三方中转）。⑤ README 签到列表含约两成作者邀请/推广链接，注册走各站官网、不要点邀请链接；模板里的示例手机号/uid 记得替换成自己的。
+
+### 21. ZCode-Daily（ZCode 限时套餐自动领取，2026-12-24 新增验证通过）
+
+- GitHub：https://github.com/L0NE-6/ZCode-Daily
+- 网站：https://zcode.z.ai（免费套餐说明见官方文档 https://zcode.z.ai/en/docs/configuration 的 Start Plan 一节）
+- 说明：自动预览并领取 ZCode 国内版/国际版当前可领的限时套餐（双来源 billing + marketing 合并、按优先级选、领取后回读有效期），支持青龙、GitHub Actions（默认仅手动触发）与本地 Python，仅依赖 requests。
+- 能领什么：新用户 Start Plan 免费体验（官方文档：5 天、每天 800 万 tokens，GLM-5.4 300 万 + GLM-5.3-Flash 500 万，到期失效）；以及不定期周末/营销限时套餐（活动制、领完即止，以服务端下发为准）。额度仅在 ZCode 客户端内使用。
+- 怎么领：运行 zcode_login.py 网页授权登录（国内版 --region cn / 国际版 --region intl），把输出的 备注|jwt|device_mid 填入青龙环境变量 ZCODE_CN_TOKENS / ZCODE_INTL_TOKENS 或 GitHub Secrets，定时运行 zcode_cn_daily.py / zcode_intl_daily.py；--preview 可只预览不领取。
+- 验证：2026-12-24 深验通过。仓库未归档，Star 8、Fork 9，最近提交 2026-12-18，open issue 0；读 README 与 workflow、审计两脚本源码（领取链路、凭据只存自有环境变量/Secrets、TLS 校验开启）；实际打开官网与官方文档核实 Start Plan 免费资格（5 天每天 800 万 tokens）与周末套餐活动机制。无绑卡/付费/可疑下载。
+- 注意：① 验证码参数不自动求解，返回 3007 时需自己从浏览器抓一次 X-Aliyun-Captcha-Verify-Param 填入（通常当天一次性），属灰色操作、介意者勿用；② 不要设置 ZCODE_INVITE_CODE（设置后会自动绑定该邀请码），ZCODE_INCENTIVE=0 可关闭任务中心查询；③ 国内版账号与 BigModel 手机号关联，介意手机号者用国际版 z.ai 账号；④ 默认客户端版本 3.18.0 偏旧，营销套餐领不到时用 ZCODE_APP_VERSION 覆盖为最新版；⑤ 免费额度为限时体验/活动制，不是长期每日福利，等要用时再开。
+
+### 22. awesome-free-ai-api（免费 AI 推理 API 清单，每日探活，2026-12-25 新增验证通过）
+
+- GitHub：https://github.com/YoannDev90/awesome-free-ai-api
+- 网站：配套站 https://gratisfy.xyz/ （模型/限额/状态查询）
+- 说明：128 家免费 AI 推理 API 提供商清单，每行含模型、要求、Tested 标记、Last checked 日期与状态链接，仓库每日自动刷新探活结果。
+- 能领什么：各家免费档 API 额度（模型与限额以每行链接的提供商官网为准），适合找免绑卡的免费 LLM API 备选。
+- 怎么领：打开 README 表格，优先挑 Tested 为 ✅ 且 Last checked 为近几日的行，点提供商官网链接按其免费档说明注册领 key；清单本身无需注册、无需绑卡。
+- 验证：2026-12-25 打开 README 全表核对通过：128 行中 116 行 Tested ✅、10 行 ❌，123 行 Last checked 为 2026-12-24，最近提交 2026-12-24（chore: refresh daily site checks），Star 147，未归档；并实际打开配套站 gratisfy.xyz 确认加载正常。无绑卡/付费/可疑下载要求（清单层面）。
+- 注意：① 只挑 ✅ 行，❌ 行不要用；② 表格不标注是否需绑卡，注册前以提供商官网为准，遇到要银行卡或手机号就停；③ 清单含不少第三方中转/聚合网关类提供商，请求会经第三方路由，敏感代码与数据不要走这类接口，优先选官方直连的提供商；④ 配套站 Gratisfy 的统一 API 入口同样经第三方路由，只用它查模型与限额、不要把自己的 key 交给它代管。
+
+### 23. awesome-free-byok-models（可自续免费 LLM API 模型清单，2026-12-26 新增验证通过）
+
+- GitHub：https://github.com/velo4705/awesome-free-byok-models
+- 网站：无独立官网，项目页即官网
+- 说明：只收录当前可用、额度可自动续的文本生成 LLM API 免费档（BYOK 自带 key 接入编程工具/自有项目），明确排除需绑卡/证件验证、试用后付费、逆向 gated 模型与需居住验证的网关；分推荐、可续、不可续三档，含额度/上下文/延迟与验证日期。
+- 能领什么：各家免费档 API 额度（如 Groq、Gemini、Cloudflare Workers AI、Cohere、NVIDIA NIM 等官方档，以及部分聚合网关免费档），具体以每项引用的提供商官网为准。
+- 怎么领：打开 README 优先挑 Recommended / Replenishable 档里官方直连的提供商，点其文档/控制台链接按免费档说明注册领 key，再填入自己的工具；清单本身无需注册、无需绑卡。
+- 验证：2026-12-26 打开 README 核对通过（收录范围、移除政策、数据来源与 scripts/verify.py 探活脚本说明齐全，并实际读回 verify.py 确认其用自有 key 探活端点），最近提交 2026-12-25、Star 111、open issue 0，未归档，仍在维护。无绑卡/付费/可疑下载要求（清单层面）。
+- 注意：① 清单含不少第三方聚合网关（如 cheapllm.shop、ElectronHub、Naga AI 等），请求经第三方路由，敏感代码与数据不要走这类接口，优先官方直连；② 免费档与限额变化快，注册与接入前以提供商控制台最新说明为准，遇到要银行卡或手机号就停；③ 不要把自己的 key 交给任何第三方代管，只填自己的工具/环境。
+
+### 24. ItchClaim（itch.io 限时免费游戏自动领取，2026-12-27 新增验证通过）
+
+- GitHub：https://github.com/Smart123s/ItchClaim
+- 网站：https://itch.io
+- 说明：自动领取 itch.io 上当前 100% 折扣（$0 限时免费）的游戏并加入自己库的开源工具，支持 pip 安装与 Docker，可按 cron 定时运行；免费促销清单由项目 CI 每 6 小时收集后供客户端下载，减少对 itch.io 的抓取压力。
+- 能领什么：itch.io 各创作者限时 100% off 的游戏（领取后留在自己库里），具体以领取时仍在促销期为准。
+- 怎么领：`pip install itchclaim` 后运行 `itchclaim --login <用户名> claim`，首次按提示输入密码登录；或用 Docker 镜像 ghcr.io/smart123s/itchclaim 并挂载会话目录。登录页受 Cloudflare 保护时需本机 Chrome/Chromium（FlareSolverr）。
+- 验证：2026-12-27 打开 README 全文与 issue 核对通过：Star 146、最近提交 2026-11-22（v2.0.0）、未归档；FAQ 明说只在本机保存 session ID 与 csrf-token、不保存密码与 2FA 码，凭据不交第三方；核对 itch.io 官网促销页可打开。无绑卡/手机号/付费要求。
+- 注意：① 作者明说该工具与 itch.io 无关、使用可能违反平台规则并导致账号被封，自行评估风险，重要账号慎用；② 密码/TOTP 只在自己机器输入，不要把会话目录或环境变量分享给他人；③ 领取的是限时促销，错过即恢复原价，库里游戏质量参差，按需清理。
+
+### 25. epicgames-freebies-claimer（Epic 每周免费游戏自动领取，2026-12-28 新增验证通过）
+
+- GitHub：https://github.com/Revadike/epicgames-freebies-claimer
+- 网站：https://www.epicgames.com/store/free-games
+- 说明：本机运行的 Node.js 开源工具（需 Node.js 26 LTS 或更新），自动领取 Epic 游戏商店当前免费促销游戏，支持多账号、定时循环、webhook 通知与只读 inspect 模式；2026-12-27 合并发布 v2.0.0。
+- 能领什么：Epic 每周限时免费游戏（领取后留在自己库里），具体以领取时促销为准。
+- 怎么领：克隆仓库后 `npm start`，按 PKCE 流程在浏览器完成 Epic 登录授权（VPS/SSH 用 `--alt-login` 粘贴回调 URL）；账号元数据只存在本机 `data/accounts.json`，不填明文密码。
+- 验证：2026-12-28 打开 README 全文与 issue 核对通过：Star 2220、最近提交 2026-12-27（v2.0.0 合并）、未归档、issue 有维护者跟进；登录走 PKCE 授权、无绑卡/手机号/付费/可疑下载。Epic 免费游戏页本次抓取被策略拦截未直接打开，链接为 README 所引官方地址。
+- 注意：① 自动领取属平台规则灰色地带，仓库 issue #214 正在讨论 v2.0 是否有封号风险、尚无定论，重要账号慎用；② `data/` 目录含账号与授权信息，只放自己机器、不要分享；③ `acceptEulas` 默认关闭，开启前先看清要接受的商店 EULA。
 
 ---
 
