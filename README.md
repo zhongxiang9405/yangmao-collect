@@ -8,7 +8,7 @@
 
 待验证的项目只记在内部，不写入公开 README，避免推荐没测过的东西。
 
-最后更新：2026-12-31
+最后更新：2027-01-01
 
 ---
 
@@ -524,6 +524,36 @@
 - 怎么领：按 README 自建部署、填自己账号后定时运行；脚本本身免费、无需绑卡。
 - 验证：2026-12-31 深验通过：Star 123、Fork 709、推送 2026-12-29、未归档。
 - 注意：强警告——只自建，不要用公开试用站交 ID+密码；WebUI 若暴露公网必须设强密码并关掉默认密码（默认等于酷狗 ID）；Actions 部署需限仓 PAT 并设短有效期。
+
+### 52. awesome-free-ai-apis（89 家免费 AI API 大全，2027-01-01 新增验证通过）
+
+- GitHub：https://github.com/RitOnchain/awesome-free-ai-apis
+- 网站：无卡子清单 https://github.com/RitOnchain/awesome-free-ai-apis/blob/main/providers/no-card.md
+- 说明：89 个 provider（32 永久免费档、29 可续额度、28 一次性试用）、458 个免费模型路由，每家独立页面写清免费内容、限额、注册摩擦、OpenAI/Anthropic base URL 与模型 ID，附 Claude Code 接入与多 provider failover 指南。
+- 能领什么：各家免费 API key 与额度（如 Google AI Studio、Groq、OpenRouter、Cloudflare Workers AI 等），82 家无需绑卡。
+- 怎么领：先看 no-card 子清单，挑 provider 点进其页面，按官方链接注册（多为邮箱/Google/GitHub OAuth）建 key，再照页面给的 base URL 与模型 ID 调用；清单本身无需注册、无需绑卡。
+- 验证：2027-01-01 深验通过：Star 3516、Fork 422、未归档、issue 活跃；逐项标注册摩擦（邮箱/OAuth、手机号、绑卡），README 内无 aff 链接。
+- 注意：作者自标最后核验 2026-12-10，免费政策变化快，注册前以各 provider 官方页为准；少数条目需手机号或绑卡（如 NVIDIA NIM 需手机号），已逐项标注、避开即可；页面含作者赞助横幅与关注引导，与条目内容无关。登录路线：邮箱/OAuth 优先，勿为清单内任何一家绑卡。
+
+### 53. awesome-builder-programs（学生/开源/创业免费额度清单，2027-01-01 新增验证通过）
+
+- GitHub：https://github.com/doanbactam/awesome-builder-programs
+- 网站：无独立官网，清单内均为各项目官方申请页
+- 说明：汇总学生、开源维护者、创业团队与独立开发者可申请的 credits、grant 与免费工具，只收录官方项目页，并单列已暂停申请的项目，约 105 条。
+- 能领什么：如 GitHub Student Developer Pack、Codex for Students $100 credits（美加学生）、Firecrawl 学生 10,000 credits、各类云/AI 创业额度等，金额与资格以官方页为准。
+- 怎么领：按分类找到项目，打开官方页核资格（学生邮箱/地区/开源项目/VC 背书等），在官方站申请，不要通过第三方代申；清单本身无需注册、无需绑卡。
+- 验证：2027-01-01 深验通过：Star 175、最近提交 2026-12-31、未归档；核 README 全文与分类，抽查 GitHub Education 官方页可达且福利仍在。
+- 注意：很多项目有学生身份、地区或创业资格门槛，清单金额多为上限；申请前逐项核官方页，暂停区项目不要提前注册。登录路线：看清单无登录，申请走各官方站（多为 Google/GitHub/学校邮箱）。
+
+### 54. CreditDaddy（AI 编程工具每日积分本地聚合领取，2027-01-01 新增验证通过）
+
+- GitHub：https://github.com/techysy/CreditDaddy
+- 网站：https://github.com/techysy/CreditDaddy/releases/latest（唯一官方下载渠道）
+- 说明：本地运行的多账号管理 + 每日积分自动领取助手，覆盖 Qoder、WorkBuddy、ZCode、Trae、MiniMax、ModelScope、豆包、讯飞 Loomy 等产品线，带额度总览面板，AGPL-3.0 永久免费。
+- 能领什么：各产品线每日签到/成长积分自动领取与余额汇总，本地守护进程定时轮询、已领自动跳过。
+- 怎么领：从 GitHub Releases 下载对应平台包（或 Docker / npm 离线包），本地启动面板，逐个登录自己各产品线账号后开启自动领取；工具本身本地运行、无第三方托管、无需绑卡。
+- 验证：2027-01-01 深验通过：Star 287、Fork 38、最近提交 2026-12-31、v1.9.0 Release 可达并提供校验和；确认本地监听 127.0.0.1、凭据本机加密存储、无付费版。
+- 注意：强警告——敏感凭据工具，会读取本机客户端登录态并管理多账号会话，只用自己账号、只从官方 Releases 下载并核校验和，macOS 包未公证需右键打开；多账号与验证码自动处理有封号/风控风险，建议先单账号试运行，不要在不可信机器或 NAS 上裸奔面板。登录路线：各产品线走其官方登录（浏览器/手机号/验证码混合），凭据不交第三方。
 
 ---
 
