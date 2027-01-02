@@ -2,7 +2,7 @@
 
 详细记录（使用方法、有效期、限制）在个人云盘维护，此处只留简要清单。只记真正验证到账的项目。
 
-更新：2027-01-02（95 项有效 + Qoder 待激活；Sybil 免费窗口 2027-01-02 01:00 结束已移除，Sakana Chat 新领）
+更新：2027-01-02（98 项有效 + Qoder 待激活；Sybil 免费窗口 2027-01-02 01:00 结束已移除，Sakana/J-Quants/Adobe/Infisical 新领）
 
 | # | 名称 | 奖励 | 使用入口 |
 |---|---|---|---|
@@ -11,7 +11,7 @@
 | 3 | TestSprite | Free 每月 150 credits，已到账 | https://www.testsprite.com/dashboard-v3/o/zhongxiang9405s-workspace-17dfb1f6/get-started |
 | 4 | Paperguide | 每月 1,500 AI 积分，已到账 | https://paperguide.ai/zh/ |
 | 5 | Free.ai | 每天 30,000 tokens 已到账（2026-12-21 站点恢复、当日已刷新；API key 已导出） | https://free.ai/account/ |
-| 6 | 1min.AI | 注册赠 250,000 + 每天访问 15,000 credits（余额 361,000） | https://app.1min.ai |
+| 6 | 1min.AI | 注册赠 250,000 + 每天访问 15,000 credits（余额 376,000） | https://app.1min.ai |
 | 7 | Mudbase Studio | 每个活跃日 +100 credits，每月最高 500（签到受阻·降级观察：强制手机号验证） | https://studio.mudbase.dev |
 | 8 | NoScribe | 每月 300 credits 已到账，1 credit = 1 分钟转录，约 5 小时 | https://noscribe.ai/app/account |
 | 9 | Kling AI | 免费月度 66 credits 已到账，有效期至 2027-01-15 | https://kling.ai/app/account |
@@ -19,7 +19,7 @@
 | 11 | Suno | 每天 50 song credits，免费模型可用（2026-12-20 21:00 settings 页确认剩余 200，与 50/天口径不一致，以实测为准） | https://suno.com |
 | 12 | Dreamina | 每天登录访问 225 credits，已到账 | https://dreamina.capcut.com |
 | 13 | Leonardo AI | 每天 150 Fast Tokens 已到账，每 24 小时重置不累积 | https://app.leonardo.ai |
-| 14 | PixAI | 每日 10,000（余额 406,500含12-31兑换码+148,500；12-31当日10,000记损失，01-01新一期验证失败待01-02 06:45备份重试） | https://pixai.art |
+| 14 | PixAI | 每日 10,000（余额 406,500含12-31兑换码+148,500；连续三期验证失败记损失，01-02共5次达上限21:00不补试） | https://pixai.art |
 | 15 | WeWeb | 每月 1M AI tokens 已到账，2027-01-15 刷新 | https://dashboard.weweb.io |
 | 16 | Mem0 | 每月 50,000 adds + 10,000 retrievals（BYOK 已连接 OpenRouter 免费模型，2026-12-20 实测） | https://app.mem0.ai |
 | 17 | RaoMusic | 每天 2 首免费歌 + 每月 50 credits 已到账 | https://raomusic.com/create |
@@ -101,4 +101,7 @@
 | 93 | Affinity by Canva + Canva Free | Affinity 全工具免费无水印可商用 + Canva Free 模板/5GB/每月 20 次 AI | https://affinity.studio |
 | 94 | Wav | 1 月免费窗口每天 50 次×1,000 字符 TTS（博客口径、UTC 午夜重置；日语实测生成+个人用途下载成功、积分未扣；API 需绑卡未开通；至 2027-01-31） | https://wav.com/ |
 | 95 | Sakana Chat | Namazu/Fugu Max 2.0 当前免费（额度未公布，Fugu Max 周重置，训练已关，日语实测通过） | https://chat.sakana.ai/ |
+| 96 | J-Quants API Free | Free ¥0 日股官方数据 2 年历史 12 周延迟、5 calls/min、官方 MCP、无 CSV（key 已签发待导出） | https://jpx-jquants.com/en |
+| 97 | Adobe Acrobat Services API | 500 Document Transactions/月长期免费，PDF Extract/OCR/转换（凭据已建、Secret 待取） | https://developer.adobe.com/console |
+| 98 | Infisical Free | $0 forever 密钥管理：5 identities/无限 projects/3 environments/10 Secret Syncs | https://app.infisical.com/ |
 | — | Qoder（待激活，不计入有效） | 14 天 Pro 试用 + 300 Credits，结束自动降级免费版无费用 | https://qoder.com |
