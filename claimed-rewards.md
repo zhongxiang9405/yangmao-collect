@@ -2,7 +2,7 @@
 
 详细记录（使用方法、有效期、限制）在个人云盘维护，此处只留简要清单。只记真正验证到账的项目。
 
-更新：2026-12-31（94 项有效 + Qoder 待激活）
+更新：2027-01-02（95 项有效 + Qoder 待激活；Sybil 免费窗口 2027-01-02 01:00 结束已移除，Sakana Chat 新领）
 
 | # | 名称 | 奖励 | 使用入口 |
 |---|---|---|---|
@@ -11,7 +11,7 @@
 | 3 | TestSprite | Free 每月 150 credits，已到账 | https://www.testsprite.com/dashboard-v3/o/zhongxiang9405s-workspace-17dfb1f6/get-started |
 | 4 | Paperguide | 每月 1,500 AI 积分，已到账 | https://paperguide.ai/zh/ |
 | 5 | Free.ai | 每天 30,000 tokens 已到账（2026-12-21 站点恢复、当日已刷新；API key 已导出） | https://free.ai/account/ |
-| 6 | 1min.AI | 注册赠 250,000 + 每天访问 15,000 credits（余额 346,000） | https://app.1min.ai |
+| 6 | 1min.AI | 注册赠 250,000 + 每天访问 15,000 credits（余额 361,000） | https://app.1min.ai |
 | 7 | Mudbase Studio | 每个活跃日 +100 credits，每月最高 500（签到受阻·降级观察：强制手机号验证） | https://studio.mudbase.dev |
 | 8 | NoScribe | 每月 300 credits 已到账，1 credit = 1 分钟转录，约 5 小时 | https://noscribe.ai/app/account |
 | 9 | Kling AI | 免费月度 66 credits 已到账，有效期至 2027-01-15 | https://kling.ai/app/account |
@@ -19,7 +19,7 @@
 | 11 | Suno | 每天 50 song credits，免费模型可用（2026-12-20 21:00 settings 页确认剩余 200，与 50/天口径不一致，以实测为准） | https://suno.com |
 | 12 | Dreamina | 每天登录访问 225 credits，已到账 | https://dreamina.capcut.com |
 | 13 | Leonardo AI | 每天 150 Fast Tokens 已到账，每 24 小时重置不累积 | https://app.leonardo.ai |
-| 14 | PixAI | 每日 10,000（余额 406,500含12-31兑换码+148,500；当日10,000验证失败待01-01 06:45备份重试） | https://pixai.art |
+| 14 | PixAI | 每日 10,000（余额 406,500含12-31兑换码+148,500；12-31当日10,000记损失，01-01新一期验证失败待01-02 06:45备份重试） | https://pixai.art |
 | 15 | WeWeb | 每月 1M AI tokens 已到账，2027-01-15 刷新 | https://dashboard.weweb.io |
 | 16 | Mem0 | 每月 50,000 adds + 10,000 retrievals（BYOK 已连接 OpenRouter 免费模型，2026-12-20 实测） | https://app.mem0.ai |
 | 17 | RaoMusic | 每天 2 首免费歌 + 每月 50 credits 已到账 | https://raomusic.com/create |
@@ -76,28 +76,29 @@
 | 68 | Requesty | 免费模型 200 请求/天 + 20/分钟（Gemma 4 / Nemotron，每日重置） | https://app.requesty.ai/model-library |
 | 69 | Voyage AI | 17 个模型首批免费 tokens（多数 200M、finance-2/law-2 为 50M），无到期日，3 RPM/10K TPM | https://dashboard.voyageai.com/ |
 | 70 | Google Flow | 非订阅每天 50 credits 不结转（Veo 3.1-Lite 约 5 条/天） | https://flow.google.com/ |
-| 71 | Sybil | 107 个开放模型聊天+API 预览期免费（无卡无手机号，免费至 2027-01-02 01:00 北京时间，之后无免费档） | https://sybil.com/chat |
-| 72 | CLoD | 每日免费文本 50 请求/200K tokens + 5 图/天 + 3 视频/天（每日重置） | https://app.clod.io/user |
-| 73 | Adaption | 1,000 credits（$1,000）永不过期，Free 档每月再发 1,000 叠加；数据集/后训练/开源模型推理，Free 产出不可商用 | https://adaptionlabs.ai/app |
-| 74 | Fish Audio | s3-pro-free 免费 TTS 不消耗 credit（新 key 实测通过；博客称免费至 2026-12-31、账户页未证实） | https://fish.audio/app/developers/ |
-| 75 | Google Gemini API | AI Studio 免费层级 token 免费（Flash-Lite 约 500 请求/天，未设结算） | https://aistudio.google.com/ |
-| 76 | Z AI | GLM-4.7/4.5/4.6V-Flash 永久免费 | https://chat.z.ai/ |
-| 77 | TinyFish | Search 500 次/小时 + Fetch 1,000 URL/天免费 + 钱包 $9 | https://agent.tinyfish.ai/api-keys |
-| 78 | Pinecone | Starter 永久免费 2GB / 写 2M / 读 1M（月） | https://app.pinecone.io/ |
-| 79 | Neon | Free Postgres 100 项目、每项目 100 CU-hrs/月、1GB 存储 | https://console.neon.tech/ |
-| 80 | OpenTyphoon | 文本 200/分钟 + OCR 20/分钟 + ASR 100/分钟（key 至 2027-03-30） | https://playground.opentyphoon.ai/ |
-| 81 | Diffbot | Extract 10,000/月 + KG & Enhance 800 + NL 500 | https://app.diffbot.com/ |
-| 82 | TiDB Cloud Starter | 东京免费 MySQL 实例 25GiB 行存 + 250M RU/月 | https://tidbcloud.com/ |
-| 83 | Aiven | 免费 OpenSearch（4GB/20GB）+ PostgreSQL（1CPU/1GB/1GB） | https://console.aiven.io/ |
-| 84 | Vidnoz | 每日 30 credits≈1 分钟数字人视频（24 小时过期，入每日签到） | https://aiapp.vidnoz.com/index.html |
-| 85 | Colossyan | NEO 30 分钟 + NEO2 3 分钟数字人视频（约 2027-01-31 续期，720p 水印） | https://app.colossyan.com/ |
-| 86 | LangSearch | 每日 1,000,000 tokens Web Search + Rerank | https://langsearch.com/overview |
-| 87 | Google Stitch | 每日 400 credits UI 设计 | https://stitch.withgoogle.com |
-| 88 | Playyy | 每日 25 credits 不结转 + 奖励 25 永不过期（仅个人用途） | https://playyy.ai/home |
-| 89 | SingleStore Helios | Shared 免费 10GB 云 SQL（Standard $500 未开通、等要用时再开） | https://portal.singlestore.com/ |
-| 90 | Google Pomelli | Labs 免费数百次图片+视频生成（精确额度未公布） | https://labs.google.com/pomelli |
-| 91 | PostHog | 永久免费分析 100 万 events/月 + Replay/Flags/Errors | https://us.posthog.com/ |
-| 92 | Grafana Cloud | 永久免费 10k series + Logs/Traces/Profiles 各 50GB/月 | https://grafana.com/ |
-| 93 | Elicit | Basic 永久免费：138M+ 论文无限搜索/摘要/全文聊天/Zotero 导入 | https://elicit.com/ |
-| 94 | Affinity by Canva + Canva Free | Affinity 全工具免费无水印可商用 + Canva Free 模板/5GB/每月 20 次 AI | https://affinity.studio |
+| 71 | CLoD | 每日免费文本 50 请求/200K tokens + 5 图/天 + 3 视频/天（每日重置） | https://app.clod.io/user |
+| 72 | Adaption | 1,000 credits（$1,000）永不过期，Free 档每月再发 1,000 叠加；数据集/后训练/开源模型推理，Free 产出不可商用 | https://adaptionlabs.ai/app |
+| 73 | Fish Audio | s3-pro-free 免费 TTS 不消耗 credit（新 key 实测通过；博客称免费至 2026-12-31、账户页未证实） | https://fish.audio/app/developers/ |
+| 74 | Google Gemini API | AI Studio 免费层级 token 免费（Flash-Lite 约 500 请求/天，未设结算） | https://aistudio.google.com/ |
+| 75 | Z AI | GLM-4.7/4.5/4.6V-Flash 永久免费 | https://chat.z.ai/ |
+| 76 | TinyFish | Search 500 次/小时 + Fetch 1,000 URL/天免费 + 钱包 $9 | https://agent.tinyfish.ai/api-keys |
+| 77 | Pinecone | Starter 永久免费 2GB / 写 2M / 读 1M（月） | https://app.pinecone.io/ |
+| 78 | Neon | Free Postgres 100 项目、每项目 100 CU-hrs/月、1GB 存储 | https://console.neon.tech/ |
+| 79 | OpenTyphoon | 文本 200/分钟 + OCR 20/分钟 + ASR 100/分钟（key 至 2027-03-30） | https://playground.opentyphoon.ai/ |
+| 80 | Diffbot | Extract 10,000/月 + KG & Enhance 800 + NL 500 | https://app.diffbot.com/ |
+| 81 | TiDB Cloud Starter | 东京免费 MySQL 实例 25GiB 行存 + 250M RU/月 | https://tidbcloud.com/ |
+| 82 | Aiven | 免费 OpenSearch（4GB/20GB）+ PostgreSQL（1CPU/1GB/1GB） | https://console.aiven.io/ |
+| 83 | Vidnoz | 每日 30 credits≈1 分钟数字人视频（24 小时过期，入每日签到） | https://aiapp.vidnoz.com/index.html |
+| 84 | Colossyan | NEO 30 分钟 + NEO2 3 分钟数字人视频（约 2027-01-31 续期，720p 水印） | https://app.colossyan.com/ |
+| 85 | LangSearch | 每日 1,000,000 tokens Web Search + Rerank | https://langsearch.com/overview |
+| 86 | Google Stitch | 每日 400 credits UI 设计 | https://stitch.withgoogle.com |
+| 87 | Playyy | 每日 25 credits 不结转 + 奖励 25 永不过期（仅个人用途） | https://playyy.ai/home |
+| 88 | SingleStore Helios | Shared 免费 10GB 云 SQL（Standard $500 未开通、等要用时再开） | https://portal.singlestore.com/ |
+| 89 | Google Pomelli | Labs 免费数百次图片+视频生成（精确额度未公布） | https://labs.google.com/pomelli |
+| 90 | PostHog | 永久免费分析 100 万 events/月 + Replay/Flags/Errors | https://us.posthog.com/ |
+| 91 | Grafana Cloud | 永久免费 10k series + Logs/Traces/Profiles 各 50GB/月 | https://grafana.com/ |
+| 92 | Elicit | Basic 永久免费：138M+ 论文无限搜索/摘要/全文聊天/Zotero 导入 | https://elicit.com/ |
+| 93 | Affinity by Canva + Canva Free | Affinity 全工具免费无水印可商用 + Canva Free 模板/5GB/每月 20 次 AI | https://affinity.studio |
+| 94 | Wav | 1 月免费窗口每天 50 次×1,000 字符 TTS（博客口径、UTC 午夜重置；日语实测生成+个人用途下载成功、积分未扣；API 需绑卡未开通；至 2027-01-31） | https://wav.com/ |
+| 95 | Sakana Chat | Namazu/Fugu Max 2.0 当前免费（额度未公布，Fugu Max 周重置，训练已关，日语实测通过） | https://chat.sakana.ai/ |
 | — | Qoder（待激活，不计入有效） | 14 天 Pro 试用 + 300 Credits，结束自动降级免费版无费用 | https://qoder.com |
